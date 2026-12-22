@@ -14,8 +14,8 @@
 
 ### 數位模型
 <p align="center">
-  <a href="https://sketchfab.com/3d-models/2026-formosa-wooden-blocks-x1-56b23bc751404077937319fe60700139" target="_blank" rel="nofollow">
-    <img src="https://media.sketchfab.com/models/56b23bc751404077937319fe60700139/thumbnails/83a68f19b96b496bb33fd0bffb101dfc/9802480b48084849bb2a2ee8b6333af2.jpeg" alt="圖一" width="60%" />
+  <a href="https://sketchfab.com/3d-models/2026-formosa-wooden-blocks-x5-f3a00672e96a474ab552779cc45d388b" target="_blank" rel="nofollow">
+    <img src="https://media.sketchfab.com/models/f3a00672e96a474ab552779cc45d388b/thumbnails/8060e35d974049738027faa8793355f3/5fd9adc7c06d44329c6b5a2169696160.jpeg" alt="圖一" width="60%" />
   </a>
 </p>
 
